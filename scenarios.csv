@@ -1,0 +1,7 @@
+cost_bps,band_pp,name,months,rebalances,manual_reviews,one_way_turnover_pct,cagr_pct,annualized_vol_pct,maximum_drawdown_pct,terminal_multiple
+0,3.5,0 bp cost / 3.5 pp band,312,18,0,68.6229,6.8364,13.0027,-45.7283,5.58085
+10,3.5,10 bp cost / 3.5 pp band,312,18,0,68.6229,6.8336,13.0027,-45.7348,5.57702
+25,3.5,25 bp cost / 3.5 pp band,312,18,0,68.6229,6.8294,13.0029,-45.7446,5.57129
+10,5.0,10 bp cost / 5 pp band,312,10,0,54.216,6.842,13.0247,-45.4038,5.58849
+10,8.0,10 bp cost / 8 pp band,312,7,0,60.274,7.0825,13.2388,-45.3491,5.92488
+0,0,Static initial weights; no trades,312,0,0,0,6.9809,13.3207,-45.3355,5.7804
